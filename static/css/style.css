@@ -301,9 +301,9 @@ body.past-hero .side { opacity: 1; transform: none; pointer-events: auto; }
 .side-links a.active { color: var(--primary-ink); font-weight: 700; }
 .side-links a.active .tick { height: 100%; }
 @media (min-width: 1100px) {
-  body { padding-left: var(--side-w); }
-  .hero { margin-left: calc(-1 * var(--side-w)); }
-  section.section { margin-left: calc(-1 * var(--side-w)); padding-left: var(--side-w); scroll-margin-top: 20px; }
+  /* centre content on the full viewport like the hero; only push right when the sidebar would overlap it */
+  section.section { scroll-margin-top: 20px; }
+  section.section .wrap { width: min(var(--wrap), 100% - var(--side-w) - 48px); margin-left: max(var(--side-w) + 24px, (100% - var(--wrap)) / 2); margin-right: auto; }
   .progress { left: 0; }
 }
 @media (max-width: 1099px) {
@@ -378,11 +378,11 @@ table.res thead th { font-size: .76rem; }
 
 /* ambient background: a few soft warm glows drifting very slowly behind the whole page */
 .ambient { position: fixed; inset: 0; z-index: -2; pointer-events: none; overflow: hidden; background: #fffdf9; }
-.ambient span { position: absolute; border-radius: 50%; filter: blur(80px); will-change: transform; animation: ease-in-out infinite alternate; }
-.ambient span:nth-child(1) { width: 55vmax; height: 55vmax; left: -14vmax; top: -20vmax; background: #fbe1c2; opacity: .75; animation-name: amb1; animation-duration: 4.8s; }
-.ambient span:nth-child(2) { width: 44vmax; height: 44vmax; right: -12vmax; top: 18vh; background: #fff0c2; opacity: .8; animation-name: amb2; animation-duration: 6.2s; }
-.ambient span:nth-child(3) { width: 50vmax; height: 50vmax; left: 22vw; bottom: -28vmax; background: #fde3d3; opacity: .7; animation-name: amb3; animation-duration: 7.5s; }
-.ambient span:nth-child(4) { width: 32vmax; height: 32vmax; left: 8vw; top: 45vh; background: #fdf0dc; opacity: .8; animation-name: amb4; animation-duration: 5.6s; }
+.ambient span { position: absolute; border-radius: 50%; filter: blur(70px); will-change: transform; animation: ease-in-out infinite alternate; }
+.ambient span:nth-child(1) { width: 32vmax; height: 32vmax; left: -6vmax; top: -8vmax; background: #fbe1c2; opacity: .75; animation-name: amb1; animation-duration: 4.8s; }
+.ambient span:nth-child(2) { width: 26vmax; height: 26vmax; right: -5vmax; top: 22vh; background: #fff0c2; opacity: .8; animation-name: amb2; animation-duration: 6.2s; }
+.ambient span:nth-child(3) { width: 28vmax; height: 28vmax; left: 30vw; bottom: -10vmax; background: #fde3d3; opacity: .7; animation-name: amb3; animation-duration: 7.5s; }
+.ambient span:nth-child(4) { width: 20vmax; height: 20vmax; left: 12vw; top: 50vh; background: #fdf0dc; opacity: .8; animation-name: amb4; animation-duration: 5.6s; }
 @keyframes amb1 { to { transform: translate(22vw, 18vh) scale(1.12); } }
 @keyframes amb2 { to { transform: translate(-20vw, 22vh) scale(.9); } }
 @keyframes amb3 { to { transform: translate(-16vw, -20vh) scale(1.15); } }
