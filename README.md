@@ -4,13 +4,15 @@
 
 ### Feed-forward Latent Model for 4D Novel View Synthesis
 
+<h2 align="center">ICLR 2027</h2>
+
 <p align="center">
   <a href="https://cvlab-kaist.github.io/FL4N/"><img src="https://img.shields.io/badge/Project-Page-green" alt="Project Page"></a>
   <a href="https://arxiv.org/abs/2610.35854"><img src="https://img.shields.io/badge/arXiv-Paper-b31b1b.svg" alt="arXiv"></a>
   <a href="https://huggingface.co/eunbeen-hong/FL4N"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-yellow" alt="Hugging Face"></a>
 </p>
 
-This is the official implementation of the paper **"FL4N: Feed-forward Latent Model for 4D Novel View Synthesis"** by
+This is the official implementation of the paper **"FL4N: Feed-forward Latent Model for 4D Novel View Synthesis"** (ICLR 2027) by
 [Eunbeen Hong](https://eunbeen-hong.github.io/)<sup>1</sup>, [Hyeonseo Yu](https://hdeori.github.io/)<sup>1</sup>, [Honggyu An](https://hg010303.github.io/)<sup>1</sup>, [Jooho Son](https://personal-website-rho-two-13.vercel.app/)<sup>1</sup>, [Hyunah Ko](https://hyunahko.github.io/)<sup>1</sup>, [Soowon Son](https://soow0n.github.io/)<sup>1</sup>, [Chaehyun Kim](https://kchyun.github.io/)<sup>1</sup>, [Jahyeok Koo](https://jahyeok-koo.github.io/)<sup>1</sup>, [Jisoo Kim](https://jiiiisoo.github.io/)<sup>1</sup>, [Junhwa Hur](https://hurjunhwa.github.io/)<sup>2†</sup>, [Seungryong Kim](https://cvlab.kaist.ac.kr/)<sup>1†</sup>.
 
 <sup>1</sup> KAIST AI &nbsp;&nbsp;&nbsp; <sup>2</sup> Google DeepMind
