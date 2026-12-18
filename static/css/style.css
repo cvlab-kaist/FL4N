@@ -304,6 +304,7 @@ body.past-hero .side { opacity: 1; transform: none; pointer-events: auto; }
   /* centre content on the full viewport like the hero; only push right when the sidebar would overlap it */
   section.section { scroll-margin-top: 20px; }
   section.section .wrap { width: min(var(--wrap), 100% - var(--side-w) - 48px); margin-left: max(var(--side-w) + 24px, (100% - var(--wrap)) / 2); margin-right: auto; }
+  section.section .wrap--narrow { width: min(var(--wrap-narrow), 100% - var(--side-w) - 48px); margin-left: max(var(--side-w) + 24px, (100% - var(--wrap-narrow)) / 2); }
   .progress { left: 0; }
 }
 @media (max-width: 1099px) {
