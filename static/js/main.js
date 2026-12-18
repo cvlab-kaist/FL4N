@@ -10,13 +10,16 @@
   const progress = $('.progress');
   const navLinks = $$('.nav-links a, .side-links a');
   const sections = $$('.side-links a').map(a => $(a.getAttribute('href'))).filter(Boolean);
+  const heroEl = $('.hero');
   function onScroll() {
     const h = document.documentElement;
     const p = h.scrollTop / (h.scrollHeight - h.clientHeight);
     progress.style.width = (p * 100).toFixed(2) + '%';
     let cur = null;
     for (const s of sections) if (s.getBoundingClientRect().top - 120 <= 0) cur = s;
+    if (h.scrollTop + h.clientHeight >= h.scrollHeight - 4) cur = sections[sections.length - 1];
     navLinks.forEach(a => a.classList.toggle('active', cur && a.getAttribute('href') === '#' + cur.id));
+    document.body.classList.toggle('past-hero', heroEl.getBoundingClientRect().bottom < 60);
   }
   document.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
